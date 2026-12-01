@@ -63,6 +63,11 @@ Nexora-Bank-Management/
 
 This project demonstrates the practical implementation of database management concepts, including relational database design, data organization, CRUD operations, SQL queries, transaction handling and database connectivity in a full-stack application.
 
+
+## Installation of Razorpay
+
+An online deposit way via razorpay has also been provided via whiich online deposit can be done easily.
+
 ## ACID Properties of Transactions
 
 These are the some properties which were added as the part of making our databse secure one
