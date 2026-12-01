@@ -63,6 +63,22 @@ Nexora-Bank-Management/
 
 This project demonstrates the practical implementation of database management concepts, including relational database design, data organization, CRUD operations, SQL queries, transaction handling and database connectivity in a full-stack application.
 
+## ACID Properties of Transactions
+
+These are the some properties which were added as the part of making our databse secure one
+ACID properties ensure reliable and consistent execution of database transactions.
+• Atomicity: A transaction is completed entirely or not at all. If one step fails, the 
+entire transaction is rolled back.
+• Consistency: A transaction keeps the database in a valid state by maintaining 
+constraints and rules.
+• Isolation: Multiple transactions execute without interfering with each other's 
+intermediate results.
+• Durability: Once a transaction is committed, the changes remain saved even if 
+the system crashes.
+Example in Nexora Bank: During a money transfer, money is deducted from one 
+account and credited to another. ACID properties help ensure the transfer is handled 
+reliably so partial changes don't leave the database inconsistent.
+
 ## Project Status
 
 Developed as an academic DBMS capstone project.
