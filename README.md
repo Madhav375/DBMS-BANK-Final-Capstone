@@ -69,12 +69,16 @@ These are the some properties which were added as the part of making our databse
 ACID properties ensure reliable and consistent execution of database transactions.
 • Atomicity: A transaction is completed entirely or not at all. If one step fails, the 
 entire transaction is rolled back.
+
 • Consistency: A transaction keeps the database in a valid state by maintaining 
 constraints and rules.
+
 • Isolation: Multiple transactions execute without interfering with each other's 
 intermediate results.
+
 • Durability: Once a transaction is committed, the changes remain saved even if 
 the system crashes.
+
 Example in Nexora Bank: During a money transfer, money is deducted from one 
 account and credited to another. ACID properties help ensure the transfer is handled 
 reliably so partial changes don't leave the database inconsistent.
